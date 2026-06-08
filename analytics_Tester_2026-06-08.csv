@@ -1,0 +1,3 @@
+timestamp,input,tfidf_intent,tfidf_conf,nb_intent,nb_conf,final_intent,final_conf,used_ml,models_agree
+14:04:05,"hello",greeting,0.9881,greeting,0.2482,greeting,0.6551,true,true
+14:04:10,"exit",farewell,0.2068,farewell,0.0575,farewell,0.1396,false,true
